@@ -2,10 +2,11 @@
 
 ## 🚀 About Me
 
-I am an **Electrical & Computer Engineering graduate** with a strong focus on **web development and software engineering**.
-Passionate about **building scalable applications**, I enjoy working with **ReactJS, Next.js, C#, and Python** while constantly exploring new technologies.
+Electrical & Computer Engineering graduate from the National Technical University of Athens, focused on software engineering and full-stack web development.
 
-My goal is to deliver **clean, efficient, and maintainable code** while transforming ideas into impactful solutions.
+I build modern business applications, internal tools, dashboards and APIs using technologies such as **Python, Django, React, Next.js and Microsoft SQL Server**.
+
+I am interested in **clean architecture, maintainable code, performance optimization**, testing and workflow automation.
 
 ---
 
@@ -20,20 +21,20 @@ My goal is to deliver **clean, efficient, and maintainable code** while transfor
 
 ## 🛠️ Tech Stack
 
-**Frontend Development:**
-React.js · Next.js · JavaScript · TypeScript · Bootstrap · Tailwind CSS
+**Frontend Development:**<br/>
+React · Next.js · JavaScript · TypeScript · Bootstrap · Tailwind CSS · HTMX
 
-**Backend Development:**
-Node.js · Express.js · C# · .NET · Python · Java
+**Backend Development:**<br/>
+Python · Django · Django REST Framework · Node.js · C# · .NET
 
-**Databases:**
-MySQL · MongoDB · MSSQL · SQLite
+**Databases & Infrastructure**<br/>
+Microsoft SQL Server · PostgreSQL · MySQL · SQLite · Redis · Docker
 
-**DevOps & Tools:**
+**DevOps & Tools:**<br/>
 Docker · RabbitMQ · Git · Heroku · Grafana · Postman
 
-**Other:**
-Chart.js · Data Visualization · API Development
+**Tools & Testing**<br/>
+Git · GitHub · Pytest · Playwright · Postman
 
 ---
 
@@ -44,4 +45,4 @@ Chart.js · Data Visualization · API Development
 * 🛠️ Built projects ranging from **dashboards & APIs** to **interactive UI components**
 ---
 
-🕓 *Last Updated: October 2025*
+🕓 *Last Updated: July 2026*
