@@ -1,48 +1,36 @@
 # 👨‍💻 Ioannis Papanikolaou
 
-## 🚀 About Me
+**Full Stack Developer**
 
-Electrical & Computer Engineering graduate from the National Technical University of Athens, focused on software engineering and full-stack web development.
+Electrical & Computer Engineering graduate from the National Technical University of Athens (NTUA), currently working as a Full Stack Developer with a focus on business applications, data-driven solutions and workflow automation.
 
-I build modern business applications, internal tools, dashboards and APIs using technologies such as **Python, Django, React, Next.js and Microsoft SQL Server**.
+I build and maintain web applications, APIs, dashboards and internal tools using Python, Django, FastAPI, React, Next.js and Microsoft SQL Server.
 
-I am interested in **clean architecture, maintainable code, performance optimization**, testing and workflow automation.
-
----
-
-## 📫 Contact
-
-* 📧 Email: **[johnpapani1@gmail.com](mailto:johnpapani1@gmail.com)** | **[johnpapanikolaou@protonmail.com](mailto:johnpapanikolaou@protonmail.com)**
-* 💼 LinkedIn: [linkedin.com/in/ioannis-papanikolaou](https://www.linkedin.com/in/ioannis-papanikolaou)
-* 🌐 Portfolio: [https://john-papani.github.io/](https://john-papani.github.io/)
-* 🖥️ GitHub: [github.com/john-papani](https://github.com/john-papani)
-
----
+Beyond development, I'm interested in software architecture, application performance, maintainability and building reliable systems that solve real business problems.
 
 ## 🛠️ Tech Stack
 
-**Frontend Development:**<br/>
-React · Next.js · JavaScript · TypeScript · Bootstrap · Tailwind CSS · HTMX
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTMX
 
-**Backend Development:**<br/>
-Python · Django · Django REST Framework · Node.js · C# · .NET
+**Backend:** Python · Django · FastAPI · Django REST Framework · Celery
 
-**Databases & Infrastructure**<br/>
-Microsoft SQL Server · PostgreSQL · MySQL · SQLite · Redis · Docker
+**Databases & Caching:** Microsoft SQL Server · Redis · MySQL
 
-**DevOps & Tools:**<br/>
-Docker · RabbitMQ · Git · Heroku · Grafana · Postman
+**Infrastructure & Tools:** Docker · Git · GitHub Actions · RabbitMQ · Linux
 
-**Tools & Testing**<br/>
-Git · GitHub · Pytest · Playwright · Postman
+**Testing & Monitoring:** Pytest · Playwright · Postman · Grafana
 
----
+## 🔍 What I Work On
 
-## 📌 Highlights
+- Full-stack business applications and internal platforms
+- REST APIs and integrations with enterprise systems
+- Business intelligence dashboards and reporting automation
+- Background processing and scheduled workflows
+- Application performance and database optimization
+- Containerized applications and deployment workflows
 
-* 🎓 Graduate of **National Technical University of Athens (NTUA)**
-* 💡 Experience in **full-stack development** and **e-commerce platforms (WooCommerce/WordPress)**
-* 🛠️ Built projects ranging from **dashboards & APIs** to **interactive UI components**
----
+## 📫 Connect
 
-🕓 *Last Updated: July 2026*
+- **LinkedIn:** [linkedin.com/in/ioannis-papanikolaou](https://www.linkedin.com/in/ioannis-papanikolaou)
+- **Portfolio:** [john-papani.github.io](https://john-papani.github.io/)
+- **Email:** [johnpapani1@gmail.com](mailto:johnpapani1@gmail.com)
